@@ -28,6 +28,8 @@ Set the design and simulation top modules for each lab, then run Behavioral Simu
 
 ### 1. 2-to-1 multiplexer
 
+![2-to-1 multiplexer block diagram](mux2to1/doc/mux2to1.drawio.svg)
+
 | Parameter | Value |
 | --- | --- |
 | Design top | mux2to1 |
