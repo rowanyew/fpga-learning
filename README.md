@@ -44,6 +44,8 @@ Set the design and simulation top modules for each lab, then run Behavioral Simu
 
 ### 2. 3-to-8 one-hot decoder
 
+![3-to-8 one-hot decoder block diagram](decoder3to8/doc/decoder3to8.drawio.svg)
+
 | Parameter | Value |
 | --- | --- |
 | Design top | decoder3to8 |
