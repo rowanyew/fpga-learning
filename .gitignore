@@ -19,6 +19,3 @@
 
 # Xilinx design constraints
 !/*/*.srcs/constrs_1/new/*.xdc
-
-# Exclude work-in-progress labs
-/counter/
